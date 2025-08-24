@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOR</title>
+</head>
+<body>
+
+    <input placeholder="Digite o nome do Contato">
+    <p></p>
+    <button onclick="search()"> Procurar Contato </button>
+    
+</body>
+<script>
+
+let p = document.querySelector("p")
+let input = document.querySelector("input")
+
+const contacts = [
+    { name: "Eden", number: "(21) 9-71297623"},
+    { name: "Giulia", number: "(21) 9-7477-7040"},
+    { name: "Dgiane", number: "(21) 9-7434-7248"},
+    { name: "Tiago", number: "(21) 9-8230-5395"}, 
+    { name: "Luanna", number: "(21) 9-6851-7902"},
+    { name: "JU", number: "(21) 9-9039-8596"},
+
+]
+
+function search() {
+
+    for (let i = 0; i < contacts.length; i++ ) {
+
+        if (input.value.toLowerCase() === contacts[i].name.toLowerCase()) {
+            
+            p.innerHTML = " Contato Encontrado Nome:" + contacts[i].name + "Tel:" + contacts[i].number
+           
+            break
+
+        } else {
+            p.innerHTML = " Contato não encontrado"
+        }
+
+    }
+    
+
+    }
+
+
+
+
+
+</script>
+</html>
